@@ -1,0 +1,10 @@
+{
+  "description": "Explore an India-based personal trainer’s certified coaching, goal-focused training plans, home visits, and online sessions, then book directly via WhatsApp.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
